@@ -2,6 +2,8 @@
 
 A small Streamlit app that uses Google Gemini (`google-generativeai`) to generate and refine HTML/CSS/JavaScript snippets for web components, with a live preview and export helpers.
 
+Demo: [Legoding](https://legoding-kgp7sktgn45urr92ndp3mf.streamlit.app/)
+
 ## Features
 
 - Generate HTML/CSS/JS from a prompt (Gemini)
